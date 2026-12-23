@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Shashi Deep. SRE, DevOps and AI infrastructure.">
 </picture>
 
-48 small projects on running AI systems and the infrastructure under them. Each one takes a single problem, reproduces it, and tests a fix. Every README has the real output and a section on limits. Test data is synthetic or public.
+55 small projects on running AI systems and the infrastructure under them. Each one takes a single problem, reproduces it, and tests a fix. Every README has the real output and a section on limits. Test data is synthetic or public.
 
 [LinkedIn](https://www.linkedin.com/in/shashideep/) &nbsp;·&nbsp; [Email](mailto:dshashideep@gmail.com)
 
@@ -80,6 +80,7 @@ Manual changes hide among the fields that a Kubernetes server adds.
 | [**AI agents**](https://github.com/shashi-deep/agent-reliability-lab) | 7 | Loops, replay tests, checkpoints, handoffs and MCP servers | [![CI](https://github.com/shashi-deep/agent-reliability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/agent-reliability-lab/actions/workflows/ci.yml) |
 | [**RAG**](https://github.com/shashi-deep/rag-engineering-lab) | 7 | Search quality, chunking, vector search, upgrades and tenant isolation | [![CI](https://github.com/shashi-deep/rag-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/rag-engineering-lab/actions/workflows/ci.yml) |
 | [**LLM serving**](https://github.com/shashi-deep/llm-serving-lab) | 6 | Load, batching, caching, routing and memory for vLLM-style servers | [![CI](https://github.com/shashi-deep/llm-serving-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/llm-serving-lab/actions/workflows/ci.yml) |
+| [**LLM evals and tracing**](https://github.com/shashi-deep/llm-evals-observability-lab) | 7 | Judges, sample size, regression gates, tracing and cost | [![CI](https://github.com/shashi-deep/llm-evals-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/llm-evals-observability-lab/actions/workflows/ci.yml) |
 | [**SRE**](https://github.com/shashi-deep/sre-lab) | 7 | SLOs, error budgets, overload, canaries and incidents | [![CI](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml) |
 | [**Monitoring**](https://github.com/shashi-deep/monitoring-lab) | 6 | Prometheus, Grafana, OpenTelemetry and logs | [![CI](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml) |
 | [**DevOps and platform**](https://github.com/shashi-deep/platform-engineering-lab) | 6 | Terraform, CI, containers, supply chain and GitOps | [![CI](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml) |
@@ -142,6 +143,21 @@ Open a topic to see its projects.
 | [Semantic cache risks](https://github.com/shashi-deep/llm-serving-lab/tree/main/04-semantic-cache-risks) | On a deliberately hard set, 76 of 142 cache hits were wrong answers |
 | [Model gateway](https://github.com/shashi-deep/llm-serving-lab/tree/main/05-model-gateway) | A full outage costs 6 backend calls per 100 requests, not 300 |
 | [KV cache calculator](https://github.com/shashi-deep/llm-serving-lab/tree/main/06-kv-cache-calculator) | Matches 28 of 28 vLLM startup logs from public issues |
+
+</details>
+
+<details>
+<summary><b>LLM evals and tracing</b></summary>
+
+| Project | What it shows |
+| --- | --- |
+| [LLM judge calibration](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/01-llm-judge-calibration) | The same judge agrees with the labels 10% or 60% of the time, depending on answer order |
+| [Eval sample size](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/02-eval-sample-size) | Simulated: with 100 cases, an equal prompt looks better 46% of the time |
+| [Golden set gate](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/03-golden-set-gate) | Separates real drops from noise, and lists the cases that flipped |
+| [GenAI tracing](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/04-genai-tracing) | OpenTelemetry traces for an agent that keep customer text out |
+| [LLM cost attribution](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/05-llm-cost-attribution) | Cost per tenant and feature, with cached tokens and retries counted correctly |
+| [Structured output checker](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/06-structured-output-checker) | A repair loop made 15 extra calls and fixed none of 10 bad answers |
+| [Prompt registry](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/07-prompt-registry) | Ties each trace to the exact prompt text, also after a rollback |
 
 </details>
 
