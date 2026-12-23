@@ -186,7 +186,7 @@ Separates manual changes from the fields that a Kubernetes server adds, includin
 | [Admission policies](https://github.com/shashi-deep/kubernetes-lab/tree/main/02-admission-policies) | ValidatingAdmissionPolicy rules with tests for accepted and refused manifests |
 | [Network policy tests](https://github.com/shashi-deep/kubernetes-lab/tree/main/03-network-policy-tests) | Checks which connections are open in a cluster against the intended ones |
 | [RBAC auditor](https://github.com/shashi-deep/kubernetes-lab/tree/main/04-rbac-auditor) | Finds indirect paths to cluster-admin |
-| [Crash-safe operator](https://github.com/shashi-deep/kubernetes-lab/tree/main/05-tiny-operator) | A small operator that recovers from a crash at any step |
+| [Crash-safe operator](https://github.com/shashi-deep/kubernetes-lab/tree/main/05-tiny-operator) | An operator that recovers from a crash at any step |
 | [Autoscaler behaviour](https://github.com/shashi-deep/kubernetes-lab/tree/main/06-hpa-behaviour-lab) | Simulates HPA settings, checked against the real controller |
 | [Manifest linter](https://github.com/shashi-deep/kubernetes-lab/tree/main/07-manifest-linter) | Finds valid manifests that can cause an outage |
 
