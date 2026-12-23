@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Shashi Deep. SRE, DevOps and AI infrastructure.">
 </picture>
 
-62 small projects on running AI systems and the infrastructure under them. Each one takes a single problem, reproduces it, and tests a fix. Every README has the real output and a section on limits. Test data is synthetic or public.
+These are my personal projects in site reliability, platform engineering and AI infrastructure. Each one starts from a failure that real systems run into, reproduces it, and works through a fix with tests.
 
 [LinkedIn](https://www.linkedin.com/in/shashideep/) &nbsp;·&nbsp; [Email](mailto:dshashideep@gmail.com)
 
@@ -15,18 +15,14 @@
 
 **[MCP rug-pull guard](https://github.com/shashi-deep/mcp-rugpull-guard)**
 
-An MCP server can change its tools after you approve them. This proxy shows the client only the approved copy.
-
-`0 of 12 changes got through, against 7 of 12 for a common hash check`
+An MCP server can change its tools after they have been approved. This proxy keeps clients on the approved definitions and blocks calls to anything that changed.
 
 </td>
 <td width="50%" valign="top">
 
 **[Prompt injection lab](https://github.com/shashi-deep/agent-security-lab/tree/main/01-prompt-injection-lab)**
 
-Text in a document gives an AI agent orders. Six common defences, measured on a local model.
-
-`Unrequested mail: 18 of 30 runs undefended, 12 with prompt marks, 0 with checks in code`
+Measures how well common defences stop instructions hidden in documents. Controls enforced in code held. Controls that only change the prompt did not.
 
 </td>
 </tr>
@@ -35,18 +31,14 @@ Text in a document gives an AI agent orders. Six common defences, measured on a 
 
 **[Retry storm](https://github.com/shashi-deep/sre-lab/tree/main/04-retry-storm)**
 
-A database freezes for two seconds and the service stays down, because every layer is still retrying.
-
-`1 request became 64. A 10% retry budget recovered in about a second`
+Shows how retries at every layer keep a service down after a short database freeze, and how a retry budget lets it recover.
 
 </td>
 <td width="50%" valign="top">
 
 **[KV cache calculator](https://github.com/shashi-deep/llm-serving-lab/tree/main/06-kv-cache-calculator)**
 
-Works out how much GPU memory each LLM request needs from the model's config.
-
-`Matches 28 of 28 vLLM startup logs from public issues`
+Works out how much GPU memory an LLM needs per request from its model config. Checked against vLLM startup logs from public issues.
 
 </td>
 </tr>
@@ -55,181 +47,175 @@ Works out how much GPU memory each LLM request needs from the model's config.
 
 **[Zero-downtime rollout](https://github.com/shashi-deep/kubernetes-lab/tree/main/01-zero-downtime-rollout)**
 
-A normal rolling update drops requests. This adds one fix at a time and counts again on a real cluster.
-
-`528 of 843 requests failed before, 0 of 3,231 after`
+Finds where a rolling update drops requests and fixes each cause in turn, measured under load on a multi-node cluster.
 
 </td>
 <td width="50%" valign="top">
 
 **[GitOps drift detector](https://github.com/shashi-deep/platform-engineering-lab/tree/main/06-gitops-drift-detector)**
 
-Manual changes hide among the fields that a Kubernetes server adds.
-
-`Found a hand-added variable that kubectl diff did not show`
+Separates manual changes from the fields that a Kubernetes server adds, including changes that kubectl diff does not show.
 
 </td>
 </tr>
 </table>
 
-## All projects
+## Projects by area
 
-| Topic | Projects | Covers | Tests |
-| --- | --- | --- | --- |
-| [**AI agent security**](https://github.com/shashi-deep/agent-security-lab) | 7 | Prompt injection, tool poisoning, egress, policy and audit logs | [![CI](https://github.com/shashi-deep/agent-security-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/agent-security-lab/actions/workflows/ci.yml) |
-| [**AI agents**](https://github.com/shashi-deep/agent-reliability-lab) | 7 | Loops, replay tests, checkpoints, handoffs and MCP servers | [![CI](https://github.com/shashi-deep/agent-reliability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/agent-reliability-lab/actions/workflows/ci.yml) |
-| [**RAG**](https://github.com/shashi-deep/rag-engineering-lab) | 7 | Search quality, chunking, vector search, upgrades and tenant isolation | [![CI](https://github.com/shashi-deep/rag-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/rag-engineering-lab/actions/workflows/ci.yml) |
-| [**LLM serving**](https://github.com/shashi-deep/llm-serving-lab) | 6 | Load, batching, caching, routing and memory for vLLM-style servers | [![CI](https://github.com/shashi-deep/llm-serving-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/llm-serving-lab/actions/workflows/ci.yml) |
-| [**LLM evals and tracing**](https://github.com/shashi-deep/llm-evals-observability-lab) | 7 | Judges, sample size, regression gates, tracing and cost | [![CI](https://github.com/shashi-deep/llm-evals-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/llm-evals-observability-lab/actions/workflows/ci.yml) |
-| [**SRE**](https://github.com/shashi-deep/sre-lab) | 7 | SLOs, error budgets, overload, canaries and incidents | [![CI](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml) |
-| [**Monitoring**](https://github.com/shashi-deep/monitoring-lab) | 6 | Prometheus, Grafana, OpenTelemetry and logs | [![CI](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml) |
-| [**Kubernetes**](https://github.com/shashi-deep/kubernetes-lab) | 7 | Rollouts, admission, network policy, RBAC, operators and autoscaling | [![CI](https://github.com/shashi-deep/kubernetes-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/kubernetes-lab/actions/workflows/ci.yml) |
-| [**DevOps and platform**](https://github.com/shashi-deep/platform-engineering-lab) | 6 | Terraform, CI, containers, supply chain and GitOps | [![CI](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml) |
-
-Open a topic to see its projects.
+| Area | Focus | Build |
+| --- | --- | --- |
+| [**AI agent security**](https://github.com/shashi-deep/agent-security-lab) | Prompt injection, tool poisoning, egress control, policy and audit | [![Build](https://github.com/shashi-deep/agent-security-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/agent-security-lab/actions/workflows/ci.yml) |
+| [**AI agent reliability**](https://github.com/shashi-deep/agent-reliability-lab) | Loops, replay testing, checkpoints, handoffs and MCP servers | [![Build](https://github.com/shashi-deep/agent-reliability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/agent-reliability-lab/actions/workflows/ci.yml) |
+| [**Retrieval and RAG**](https://github.com/shashi-deep/rag-engineering-lab) | Search quality, chunking, vector search, upgrades and tenant isolation | [![Build](https://github.com/shashi-deep/rag-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/rag-engineering-lab/actions/workflows/ci.yml) |
+| [**LLM serving**](https://github.com/shashi-deep/llm-serving-lab) | Load testing, batching, caching, routing and GPU memory | [![Build](https://github.com/shashi-deep/llm-serving-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/llm-serving-lab/actions/workflows/ci.yml) |
+| [**LLM evaluation and tracing**](https://github.com/shashi-deep/llm-evals-observability-lab) | Judge bias, sample size, regression gates, tracing and cost | [![Build](https://github.com/shashi-deep/llm-evals-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/llm-evals-observability-lab/actions/workflows/ci.yml) |
+| [**Site reliability**](https://github.com/shashi-deep/sre-lab) | SLOs, error budgets, overload, canaries and incidents | [![Build](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml) |
+| [**Monitoring and observability**](https://github.com/shashi-deep/monitoring-lab) | Prometheus, Grafana, OpenTelemetry and logs | [![Build](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml) |
+| [**Kubernetes**](https://github.com/shashi-deep/kubernetes-lab) | Rollouts, admission, network policy, RBAC, operators and autoscaling | [![Build](https://github.com/shashi-deep/kubernetes-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/kubernetes-lab/actions/workflows/ci.yml) |
+| [**DevOps and platform**](https://github.com/shashi-deep/platform-engineering-lab) | Terraform, CI security, containers, supply chain and GitOps | [![Build](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml) |
 
 <details>
 <summary><b>AI agent security</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [Prompt injection lab](https://github.com/shashi-deep/agent-security-lab/tree/main/01-prompt-injection-lab) | Six defences measured on a local model: checks in code held, notes in the prompt did not |
-| [Tool poisoning scanner](https://github.com/shashi-deep/agent-security-lab/tree/main/02-tool-poisoning-scanner) | Finds 28 of 34 bad MCP tools in one set and only 7 of 24 in a harder one |
-| [Agent egress proxy](https://github.com/shashi-deep/agent-security-lab/tree/main/03-agent-egress-proxy) | Lets an agent's tools reach only approved hosts, and handles redirects and DNS tricks |
-| [Tool policy engine](https://github.com/shashi-deep/agent-security-lab/tree/main/04-tool-policy-engine) | Rules decide which tool calls may run; 0 of 23 bypass attempts got through |
-| [Trace secret scanner](https://github.com/shashi-deep/agent-security-lab/tree/main/05-trace-secret-scanner) | Removes keys and personal data from LLM traces, and measures what it misses |
-| [Memory poisoning demo](https://github.com/shashi-deep/agent-security-lab/tree/main/06-memory-poisoning-demo) | A planted fact misleads 7 of 10 later sessions, and 0 of 10 with trust checks in code |
-| [Tamper-evident audit log](https://github.com/shashi-deep/agent-security-lab/tree/main/07-tamper-evident-audit-log) | Shows where an agent's log was edited, cut or reordered |
+| [Prompt injection lab](https://github.com/shashi-deep/agent-security-lab/tree/main/01-prompt-injection-lab) | Compares common defences against instructions hidden in documents |
+| [Tool poisoning scanner](https://github.com/shashi-deep/agent-security-lab/tree/main/02-tool-poisoning-scanner) | Scans MCP tool definitions for hidden instructions |
+| [Agent egress proxy](https://github.com/shashi-deep/agent-security-lab/tree/main/03-agent-egress-proxy) | Limits the hosts an agent's tools can reach, including through redirects and DNS |
+| [Tool policy engine](https://github.com/shashi-deep/agent-security-lab/tree/main/04-tool-policy-engine) | Decides outside the model which tool calls may run |
+| [Trace secret scanner](https://github.com/shashi-deep/agent-security-lab/tree/main/05-trace-secret-scanner) | Removes credentials and personal data from LLM traces before export |
+| [Memory poisoning](https://github.com/shashi-deep/agent-security-lab/tree/main/06-memory-poisoning-demo) | Shows how one bad page affects later sessions, and how to enforce trust in code |
+| [Tamper-evident audit log](https://github.com/shashi-deep/agent-security-lab/tree/main/07-tamper-evident-audit-log) | Signed, hash-chained log of agent actions that shows edits, cuts and reordering |
 
 </details>
 
 <details>
-<summary><b>AI agents</b></summary>
+<summary><b>AI agent reliability</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [Runaway agent guard](https://github.com/shashi-deep/agent-reliability-lab/tree/main/01-runaway-agent-guard) | A stuck LangGraph agent stops after 6 model calls instead of 5,003 |
-| [Record and replay testing](https://github.com/shashi-deep/agent-reliability-lab/tree/main/02-record-replay-testing) | Notices 6 of 6 agent edits; tests with canned replies notice 1 |
-| [Checkpoint growth](https://github.com/shashi-deep/agent-reliability-lab/tree/main/03-checkpoint-growth) | 0.09 MB of chat became a 30.83 MB database, and 0.17 MB after pruning |
-| [Context compaction](https://github.com/shashi-deep/agent-reliability-lab/tree/main/04-context-compaction) | Simulated: rewriting the summary keeps 66% of facts; pinning facts and appending keeps 94% |
-| [Multi-agent handoff](https://github.com/shashi-deep/agent-reliability-lab/tree/main/05-multi-agent-handoff) | A message delivered twice causes 1 refund, not 2 |
-| [MCP session routing](https://github.com/shashi-deep/agent-reliability-lab/tree/main/06-mcp-session-routing) | Why MCP sessions break behind two server processes, and three ways to route them |
-| [MCP server testkit](https://github.com/shashi-deep/agent-reliability-lab/tree/main/07-mcp-server-testkit) | Six checks for local MCP servers; finds all 13 planted faults |
+| [Runaway agent guard](https://github.com/shashi-deep/agent-reliability-lab/tree/main/01-runaway-agent-guard) | Stops LangGraph agents that loop without making progress |
+| [Record and replay testing](https://github.com/shashi-deep/agent-reliability-lab/tree/main/02-record-replay-testing) | Regression tests for agents that notice a changed prompt, tool or model setting |
+| [Checkpoint growth](https://github.com/shashi-deep/agent-reliability-lab/tree/main/03-checkpoint-growth) | Measures how LangGraph checkpoints grow, and prunes them safely |
+| [Context compaction](https://github.com/shashi-deep/agent-reliability-lab/tree/main/04-context-compaction) | Compares ways to shorten a long conversation without losing key facts |
+| [Multi-agent handoff](https://github.com/shashi-deep/agent-reliability-lab/tree/main/05-multi-agent-handoff) | Handoffs between agents that stay correct when a message arrives twice |
+| [MCP session routing](https://github.com/shashi-deep/agent-reliability-lab/tree/main/06-mcp-session-routing) | Runs an MCP server on several processes without losing sessions |
+| [MCP server testkit](https://github.com/shashi-deep/agent-reliability-lab/tree/main/07-mcp-server-testkit) | Conformance and robustness checks for MCP servers |
 
 </details>
 
 <details>
-<summary><b>RAG</b></summary>
+<summary><b>Retrieval and RAG</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [Hybrid search](https://github.com/shashi-deep/rag-engineering-lab/tree/main/01-hybrid-search) | Rank fusion finds 65% of answers in the top 5, and a simple router 80% |
-| [Chunking benchmark](https://github.com/shashi-deep/rag-engineering-lab/tree/main/02-chunking-benchmark) | At 500 tokens, whole sections find 72% of answers and 300-word windows 42% |
-| [Filtered vector search](https://github.com/shashi-deep/rag-engineering-lab/tree/main/03-filtered-vector-search) | Why a filter returns 0.4 of 10 rows on pgvector 0.8.7, and what 1.0.0 changes |
-| [Embedding upgrade gate](https://github.com/shashi-deep/rag-engineering-lab/tree/main/04-embedding-upgrade-gate) | Catches a model change that drops recall from 0.67 to 0.02 without an error |
-| [RAG evaluation in CI](https://github.com/shashi-deep/rag-engineering-lab/tree/main/05-rag-eval-in-ci) | Fails the build when a small change makes answers worse |
-| [Incremental ingestion](https://github.com/shashi-deep/rag-engineering-lab/tree/main/06-incremental-ingestion) | Edits and deletes leave no stale chunks, even after a crash |
-| [Tenant isolation tests](https://github.com/shashi-deep/rag-engineering-lab/tree/main/07-tenant-isolation-tests) | Seven checks find 9 of 9 planted data leaks; the usual test finds 2 |
+| [Hybrid search](https://github.com/shashi-deep/rag-engineering-lab/tree/main/01-hybrid-search) | Compares keyword search, vector search, rank fusion and routing |
+| [Chunking benchmark](https://github.com/shashi-deep/rag-engineering-lab/tree/main/02-chunking-benchmark) | Compares chunking strategies at the same token budget |
+| [Filtered vector search](https://github.com/shashi-deep/rag-engineering-lab/tree/main/03-filtered-vector-search) | Why filters return too few rows in pgvector, and how iterative scans help |
+| [Embedding upgrade gate](https://github.com/shashi-deep/rag-engineering-lab/tree/main/04-embedding-upgrade-gate) | Detects a changed embedding model and checks an upgrade before it goes live |
+| [RAG evaluation in CI](https://github.com/shashi-deep/rag-engineering-lab/tree/main/05-rag-eval-in-ci) | Fails the build when a change makes answers worse |
+| [Incremental ingestion](https://github.com/shashi-deep/rag-engineering-lab/tree/main/06-incremental-ingestion) | Keeps the index in step with edits and deletes, also after a crash |
+| [Tenant isolation tests](https://github.com/shashi-deep/rag-engineering-lab/tree/main/07-tenant-isolation-tests) | Tests that one tenant can never retrieve another tenant's data |
 
 </details>
 
 <details>
 <summary><b>LLM serving</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [LLM load tester](https://github.com/shashi-deep/llm-serving-lab/tree/main/01-llm-load-tester) | Shows the queue a closed-loop test hides: p95 first token 117 ms or 3,074 ms |
-| [Continuous batching simulator](https://github.com/shashi-deep/llm-serving-lab/tree/main/02-continuous-batching-simulator) | Simulated: a token budget cuts p99 pauses between tokens from 219 to 33 ms |
-| [Prompt cache linter](https://github.com/shashi-deep/llm-serving-lab/tree/main/03-prompt-cache-linter) | Finds the character that stops prompt reuse |
-| [Semantic cache risks](https://github.com/shashi-deep/llm-serving-lab/tree/main/04-semantic-cache-risks) | On a deliberately hard set, 76 of 142 cache hits were wrong answers |
-| [Model gateway](https://github.com/shashi-deep/llm-serving-lab/tree/main/05-model-gateway) | A full outage costs 6 backend calls per 100 requests, not 300 |
-| [KV cache calculator](https://github.com/shashi-deep/llm-serving-lab/tree/main/06-kv-cache-calculator) | Matches 28 of 28 vLLM startup logs from public issues |
+| [LLM load tester](https://github.com/shashi-deep/llm-serving-lab/tree/main/01-llm-load-tester) | Measures latency from the planned send time, so queueing is not hidden |
+| [Continuous batching simulator](https://github.com/shashi-deep/llm-serving-lab/tree/main/02-continuous-batching-simulator) | Shows how batching and token budgets affect latency |
+| [Prompt cache linter](https://github.com/shashi-deep/llm-serving-lab/tree/main/03-prompt-cache-linter) | Finds what stops prompts from reusing the prefix cache |
+| [Semantic cache risks](https://github.com/shashi-deep/llm-serving-lab/tree/main/04-semantic-cache-risks) | Measures how often a semantic cache returns a wrong answer |
+| [Model gateway](https://github.com/shashi-deep/llm-serving-lab/tree/main/05-model-gateway) | Failover, retry budgets and circuit breaking for LLM backends, including streams |
+| [KV cache calculator](https://github.com/shashi-deep/llm-serving-lab/tree/main/06-kv-cache-calculator) | Works out GPU memory per request from a model's config |
 
 </details>
 
 <details>
-<summary><b>LLM evals and tracing</b></summary>
+<summary><b>LLM evaluation and tracing</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [LLM judge calibration](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/01-llm-judge-calibration) | The same judge agrees with the labels 10% or 60% of the time, depending on answer order |
-| [Eval sample size](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/02-eval-sample-size) | Simulated: with 100 cases, an equal prompt looks better 46% of the time |
-| [Golden set gate](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/03-golden-set-gate) | Separates real drops from noise, and lists the cases that flipped |
-| [GenAI tracing](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/04-genai-tracing) | OpenTelemetry traces for an agent that keep customer text out |
-| [LLM cost attribution](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/05-llm-cost-attribution) | Cost per tenant and feature, with cached tokens and retries counted correctly |
-| [Structured output checker](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/06-structured-output-checker) | A repair loop made 15 extra calls and fixed none of 10 bad answers |
-| [Prompt registry](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/07-prompt-registry) | Ties each trace to the exact prompt text, also after a rollback |
+| [LLM judge calibration](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/01-llm-judge-calibration) | Tests an LLM judge for position bias before its scores are trusted |
+| [Evaluation sample size](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/02-eval-sample-size) | How many cases it takes to tell a better prompt from luck |
+| [Golden set gate](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/03-golden-set-gate) | Separates real regressions from model noise in CI |
+| [GenAI tracing](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/04-genai-tracing) | OpenTelemetry tracing for agents that keeps customer text out of spans |
+| [LLM cost attribution](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/05-llm-cost-attribution) | Cost per tenant and feature, including cached tokens and retries |
+| [Structured output checker](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/06-structured-output-checker) | Validates model JSON and measures whether repair loops help |
+| [Prompt registry](https://github.com/shashi-deep/llm-evals-observability-lab/tree/main/07-prompt-registry) | Links each trace to the exact prompt text that produced it |
 
 </details>
 
 <details>
-<summary><b>SRE</b></summary>
+<summary><b>Site reliability</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [SLO burn-rate alerts](https://github.com/shashi-deep/sre-lab/tree/main/01-slo-burn-rate-alerts) | Simulated: 0.1 false pages a month instead of 14.2 |
-| [Error budget gate](https://github.com/shashi-deep/sre-lab/tree/main/02-error-budget-gate) | Ship, slow down or freeze, with an override two people sign |
-| [Chaos proxy](https://github.com/shashi-deep/sre-lab/tree/main/03-chaos-proxy) | Seven HTTP clients through nine bad network conditions |
-| [Retry storm](https://github.com/shashi-deep/sre-lab/tree/main/04-retry-storm) | One request becomes 64. A 10% retry budget recovers in about a second |
-| [Load shedding](https://github.com/shashi-deep/sre-lab/tree/main/05-load-shedding) | At twice capacity: about 200 useful answers a second instead of 0 |
-| [Canary analysis](https://github.com/shashi-deep/sre-lab/tree/main/06-canary-analysis) | Simulated: 0.8% false alarms instead of 39% |
-| [Incident timeline](https://github.com/shashi-deep/sre-lab/tree/main/07-incident-timeline) | Repairs wrong clocks, then drafts a blameless postmortem |
+| [SLO burn-rate alerts](https://github.com/shashi-deep/sre-lab/tree/main/01-slo-burn-rate-alerts) | Multi-window alerts generated from an SLO file and tested against incidents |
+| [Error budget gate](https://github.com/shashi-deep/sre-lab/tree/main/02-error-budget-gate) | A release policy based on the remaining error budget |
+| [Chaos proxy](https://github.com/shashi-deep/sre-lab/tree/main/03-chaos-proxy) | Injects network faults to test HTTP client behaviour |
+| [Retry storm](https://github.com/shashi-deep/sre-lab/tree/main/04-retry-storm) | How layered retries keep a service down, and how a retry budget helps |
+| [Load shedding](https://github.com/shashi-deep/sre-lab/tree/main/05-load-shedding) | Keeps a service useful when traffic is above capacity |
+| [Canary analysis](https://github.com/shashi-deep/sre-lab/tree/main/06-canary-analysis) | Statistical checks that reduce false alarms in canary releases |
+| [Incident timeline](https://github.com/shashi-deep/sre-lab/tree/main/07-incident-timeline) | Builds one timeline from sources with clock errors, for the postmortem |
 
 </details>
 
 <details>
-<summary><b>Monitoring</b></summary>
+<summary><b>Monitoring and observability</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [Alert rule tests](https://github.com/shashi-deep/monitoring-lab/tree/main/01-alert-rule-tests) | Five alert rules that pass the linter and can never fire |
-| [Cardinality finder](https://github.com/shashi-deep/monitoring-lab/tree/main/02-cardinality-finder) | Finds the label that turned 147 series into 8,003 |
-| [TLS expiry exporter](https://github.com/shashi-deep/monitoring-lab/tree/main/03-tls-expiry-exporter) | Still reports the date after the certificate has expired |
-| [Tail sampling](https://github.com/shashi-deep/monitoring-lab/tree/main/04-otel-tail-sampling) | Keeps 300 of 300 error and slow traces; head sampling keeps 35 |
-| [Dashboards as code](https://github.com/shashi-deep/monitoring-lab/tree/main/05-dashboards-as-code) | Tests every panel query, then loads the dashboard into Grafana |
-| [Log pattern miner](https://github.com/shashi-deep/monitoring-lab/tree/main/06-log-pattern-miner) | Finds what is new in the logs since a deploy |
+| [Alert rule tests](https://github.com/shashi-deep/monitoring-lab/tree/main/01-alert-rule-tests) | Unit tests for alert rules that look valid but can never fire |
+| [Cardinality finder](https://github.com/shashi-deep/monitoring-lab/tree/main/02-cardinality-finder) | Finds the labels that multiply Prometheus time series |
+| [TLS expiry exporter](https://github.com/shashi-deep/monitoring-lab/tree/main/03-tls-expiry-exporter) | Reports certificate expiry, also when the certificate is already invalid |
+| [Tail sampling](https://github.com/shashi-deep/monitoring-lab/tree/main/04-otel-tail-sampling) | Keeps error and slow traces with the OpenTelemetry Collector |
+| [Dashboards as code](https://github.com/shashi-deep/monitoring-lab/tree/main/05-dashboards-as-code) | Generates Grafana dashboards and tests each panel query |
+| [Log pattern miner](https://github.com/shashi-deep/monitoring-lab/tree/main/06-log-pattern-miner) | Groups log lines into patterns and shows what is new after a deploy |
 
 </details>
 
 <details>
 <summary><b>Kubernetes</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [Zero-downtime rollout](https://github.com/shashi-deep/kubernetes-lab/tree/main/01-zero-downtime-rollout) | 528 of 843 requests failed during an update; 0 of 3,231 with the full fix |
-| [Admission policies](https://github.com/shashi-deep/kubernetes-lab/tree/main/02-admission-policies) | Refuses 7 of 7 bad manifests with a clear message and accepts 6 of 6 good ones |
-| [Network policy tests](https://github.com/shashi-deep/kubernetes-lab/tree/main/03-network-policy-tests) | Tests 30 connections; one extra dash in the YAML reopens 3 of them |
-| [RBAC auditor](https://github.com/shashi-deep/kubernetes-lab/tree/main/04-rbac-auditor) | Finds indirect paths to cluster-admin; agrees with the API server on 320 of 320 questions |
-| [Tiny operator](https://github.com/shashi-deep/kubernetes-lab/tree/main/05-tiny-operator) | Recovers from a crash after each of its 6 writes |
-| [Autoscaler behaviour](https://github.com/shashi-deep/kubernetes-lab/tree/main/06-hpa-behaviour-lab) | A simulator that matches the real autoscaler on 180 of 180 decisions |
-| [Manifest linter](https://github.com/shashi-deep/kubernetes-lab/tree/main/07-manifest-linter) | Finds valid manifests that cause an outage later |
+| [Zero-downtime rollout](https://github.com/shashi-deep/kubernetes-lab/tree/main/01-zero-downtime-rollout) | Finds and fixes each cause of dropped requests during an update |
+| [Admission policies](https://github.com/shashi-deep/kubernetes-lab/tree/main/02-admission-policies) | ValidatingAdmissionPolicy rules with tests for accepted and refused manifests |
+| [Network policy tests](https://github.com/shashi-deep/kubernetes-lab/tree/main/03-network-policy-tests) | Checks which connections are open in a cluster against the intended ones |
+| [RBAC auditor](https://github.com/shashi-deep/kubernetes-lab/tree/main/04-rbac-auditor) | Finds indirect paths to cluster-admin |
+| [Crash-safe operator](https://github.com/shashi-deep/kubernetes-lab/tree/main/05-tiny-operator) | A small operator that recovers from a crash at any step |
+| [Autoscaler behaviour](https://github.com/shashi-deep/kubernetes-lab/tree/main/06-hpa-behaviour-lab) | Simulates HPA settings, checked against the real controller |
+| [Manifest linter](https://github.com/shashi-deep/kubernetes-lab/tree/main/07-manifest-linter) | Finds valid manifests that can cause an outage |
 
 </details>
 
 <details>
 <summary><b>DevOps and platform</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [Terraform module tests](https://github.com/shashi-deep/platform-engineering-lab/tree/main/01-terraform-module-tests) | Catches 17 of 17 weakened copies of a module, without a cloud account |
-| [Terraform plan gate](https://github.com/shashi-deep/platform-engineering-lab/tree/main/02-terraform-plan-gate) | Blocks risky changes that the plan summary hides |
-| [Workflow security linter](https://github.com/shashi-deep/platform-engineering-lab/tree/main/03-actions-security-linter) | Compared with zizmor on 181 public workflows, including what it misses |
-| [Container image diet](https://github.com/shashi-deep/platform-engineering-lab/tree/main/04-container-image-diet) | From 1,122.7 MB and 483 packages to 60.2 MB and 39 |
-| [Supply chain evidence](https://github.com/shashi-deep/platform-engineering-lab/tree/main/05-supply-chain-evidence) | Signed SBOM, checked in a second job; 6 of 6 tampered copies rejected |
-| [GitOps drift detector](https://github.com/shashi-deep/platform-engineering-lab/tree/main/06-gitops-drift-detector) | Reports a manual change that kubectl diff does not show |
+| [Terraform module tests](https://github.com/shashi-deep/platform-engineering-lab/tree/main/01-terraform-module-tests) | Tests a module's security settings without a cloud account |
+| [Terraform plan gate](https://github.com/shashi-deep/platform-engineering-lab/tree/main/02-terraform-plan-gate) | Blocks risky changes that are easy to miss in a plan |
+| [Workflow security linter](https://github.com/shashi-deep/platform-engineering-lab/tree/main/03-actions-security-linter) | Finds unsafe patterns in GitHub Actions workflows |
+| [Container image diet](https://github.com/shashi-deep/platform-engineering-lab/tree/main/04-container-image-diet) | Reduces image size and packages step by step, and checks the result in CI |
+| [Supply chain evidence](https://github.com/shashi-deep/platform-engineering-lab/tree/main/05-supply-chain-evidence) | Signs an SBOM and provenance, and verifies them before release |
+| [GitOps drift detector](https://github.com/shashi-deep/platform-engineering-lab/tree/main/06-gitops-drift-detector) | Finds manual changes in a cluster and ignores fields the server adds |
 
 </details>
 
 <details>
-<summary><b>Standalone</b></summary>
+<summary><b>Other projects</b></summary>
 
-| Project | What it shows |
+| Project | Description |
 | --- | --- |
-| [MCP rug-pull guard](https://github.com/shashi-deep/mcp-rugpull-guard) | Blocks an MCP server that changes its tools after you approved them |
-| [One approval, two tickets](https://github.com/shashi-deep/langgraph-interrupt-double-execution) | Why LangGraph interrupt() can repeat side effects, and what stops it |
+| [MCP rug-pull guard](https://github.com/shashi-deep/mcp-rugpull-guard) | Keeps MCP clients on the tool definitions that were approved |
+| [LangGraph interrupt and side effects](https://github.com/shashi-deep/langgraph-interrupt-double-execution) | Why one approval can run an action twice, and how to prevent it |
 
 </details>
 
-## Tools used here
+## Tools
 
-Python, LangGraph, MCP, Prometheus, Grafana, OpenTelemetry, Kubernetes, Terraform, Docker, GitHub Actions, cosign
+Python, Kubernetes, Terraform, Docker, GitHub Actions, Prometheus, Grafana, OpenTelemetry, LangGraph, MCP, PostgreSQL with pgvector, cosign
