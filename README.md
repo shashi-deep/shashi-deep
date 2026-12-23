@@ -3,8 +3,6 @@
   <img src="assets/banner-light.svg" width="100%" alt="Shashi Deep. SRE, DevOps and AI infrastructure.">
 </picture>
 
-These are my personal projects in site reliability, platform engineering and AI infrastructure. Each one starts from a failure that real systems run into, reproduces it, and works through a fix with tests.
-
 [LinkedIn](https://www.linkedin.com/in/shashideep/) &nbsp;·&nbsp; [Email](mailto:dshashideep@gmail.com)
 
 ## Selected work
