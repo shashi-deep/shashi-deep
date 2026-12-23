@@ -5,12 +5,12 @@
 
 ### Site reliability
 
-**[SLOs and incidents](https://github.com/shashi-deep/sre-lab)**: alerting, overload, safe releases
+**[SLOs and incidents](https://github.com/shashi-deep/sre-lab)**: alerting, overload, releases, backups
 
 - [Retry storm](https://github.com/shashi-deep/sre-lab/tree/main/04-retry-storm): how retries keep a service down after the first fault is gone
 - [SLO burn-rate alerts](https://github.com/shashi-deep/sre-lab/tree/main/01-slo-burn-rate-alerts): Prometheus rules generated from an SLO file
-- [Load shedding](https://github.com/shashi-deep/sre-lab/tree/main/05-load-shedding): a concurrency limit that keeps an overloaded server useful
-- Also: [Error budget gate](https://github.com/shashi-deep/sre-lab/tree/main/02-error-budget-gate), [Canary analysis](https://github.com/shashi-deep/sre-lab/tree/main/06-canary-analysis), [Chaos proxy](https://github.com/shashi-deep/sre-lab/tree/main/03-chaos-proxy), [Incident timeline](https://github.com/shashi-deep/sre-lab/tree/main/07-incident-timeline)
+- [Backup restore drill](https://github.com/shashi-deep/sre-lab/tree/main/08-backup-restore-drill): finds backups that report success but cannot be used
+- Also: [Load shedding](https://github.com/shashi-deep/sre-lab/tree/main/05-load-shedding), [Error budget gate](https://github.com/shashi-deep/sre-lab/tree/main/02-error-budget-gate), [Canary analysis](https://github.com/shashi-deep/sre-lab/tree/main/06-canary-analysis), [Chaos proxy](https://github.com/shashi-deep/sre-lab/tree/main/03-chaos-proxy), [Incident timeline](https://github.com/shashi-deep/sre-lab/tree/main/07-incident-timeline)
 
 **[Monitoring](https://github.com/shashi-deep/monitoring-lab)**: Prometheus, Grafana, OpenTelemetry, logs
 
@@ -20,16 +20,17 @@
 
 ### DevOps and platform
 
-**[Kubernetes](https://github.com/shashi-deep/kubernetes-lab)**: rollouts, access, policies, controllers
+**[Kubernetes](https://github.com/shashi-deep/kubernetes-lab)**: rollouts, access, scheduling, controllers
 
 - [Zero-downtime rollout](https://github.com/shashi-deep/kubernetes-lab/tree/main/01-zero-downtime-rollout): rolling updates that do not drop requests
 - [RBAC auditor](https://github.com/shashi-deep/kubernetes-lab/tree/main/04-rbac-auditor): indirect ways to reach cluster-admin
-- [Operator crash recovery](https://github.com/shashi-deep/kubernetes-lab/tree/main/05-tiny-operator): a controller that finishes its work after a crash partway
-- Also: [Admission policies](https://github.com/shashi-deep/kubernetes-lab/tree/main/02-admission-policies), [Network policy tests](https://github.com/shashi-deep/kubernetes-lab/tree/main/03-network-policy-tests), [HPA simulator](https://github.com/shashi-deep/kubernetes-lab/tree/main/06-hpa-behaviour-lab), [Manifest linter](https://github.com/shashi-deep/kubernetes-lab/tree/main/07-manifest-linter)
+- [GPU gang scheduling](https://github.com/shashi-deep/kubernetes-lab/tree/main/08-gpu-gang-scheduling): training jobs that block each other by holding part of the GPUs
+- Also: [Operator crash recovery](https://github.com/shashi-deep/kubernetes-lab/tree/main/05-tiny-operator), [Admission policies](https://github.com/shashi-deep/kubernetes-lab/tree/main/02-admission-policies), [Network policy tests](https://github.com/shashi-deep/kubernetes-lab/tree/main/03-network-policy-tests), [HPA simulator](https://github.com/shashi-deep/kubernetes-lab/tree/main/06-hpa-behaviour-lab), [Manifest linter](https://github.com/shashi-deep/kubernetes-lab/tree/main/07-manifest-linter)
 
-**[Platform engineering](https://github.com/shashi-deep/platform-engineering-lab)**: Terraform, CI, images, GitOps
+**[Platform engineering](https://github.com/shashi-deep/platform-engineering-lab)**: Terraform, CI, images, GitOps, databases
 
 - [Terraform plan gate](https://github.com/shashi-deep/platform-engineering-lab/tree/main/02-terraform-plan-gate): stops risky changes before they are applied
+- [Schema migration locks](https://github.com/shashi-deep/platform-engineering-lab/tree/main/07-schema-migration-locks): changing a PostgreSQL table without stopping its queries
 - [Supply chain evidence](https://github.com/shashi-deep/platform-engineering-lab/tree/main/05-supply-chain-evidence): signed SBOMs, verified before a build is used
 - Also: [Terraform module tests](https://github.com/shashi-deep/platform-engineering-lab/tree/main/01-terraform-module-tests), [GitHub Actions security linter](https://github.com/shashi-deep/platform-engineering-lab/tree/main/03-actions-security-linter), [Container image diet](https://github.com/shashi-deep/platform-engineering-lab/tree/main/04-container-image-diet), [GitOps drift detector](https://github.com/shashi-deep/platform-engineering-lab/tree/main/06-gitops-drift-detector)
 
