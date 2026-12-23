@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Shashi Deep. SRE, DevOps and AI infrastructure.">
 </picture>
 
-55 small projects on running AI systems and the infrastructure under them. Each one takes a single problem, reproduces it, and tests a fix. Every README has the real output and a section on limits. Test data is synthetic or public.
+62 small projects on running AI systems and the infrastructure under them. Each one takes a single problem, reproduces it, and tests a fix. Every README has the real output and a section on limits. Test data is synthetic or public.
 
 [LinkedIn](https://www.linkedin.com/in/shashideep/) &nbsp;·&nbsp; [Email](mailto:dshashideep@gmail.com)
 
@@ -53,11 +53,11 @@ Works out how much GPU memory each LLM request needs from the model's config.
 <tr>
 <td width="50%" valign="top">
 
-**[Runaway agent guard](https://github.com/shashi-deep/agent-reliability-lab/tree/main/01-runaway-agent-guard)**
+**[Zero-downtime rollout](https://github.com/shashi-deep/kubernetes-lab/tree/main/01-zero-downtime-rollout)**
 
-A stuck agent keeps calling the model until it reaches a very high default limit.
+A normal rolling update drops requests. This adds one fix at a time and counts again on a real cluster.
 
-`6 model calls instead of 5,003`
+`528 of 843 requests failed before, 0 of 3,231 after`
 
 </td>
 <td width="50%" valign="top">
@@ -83,6 +83,7 @@ Manual changes hide among the fields that a Kubernetes server adds.
 | [**LLM evals and tracing**](https://github.com/shashi-deep/llm-evals-observability-lab) | 7 | Judges, sample size, regression gates, tracing and cost | [![CI](https://github.com/shashi-deep/llm-evals-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/llm-evals-observability-lab/actions/workflows/ci.yml) |
 | [**SRE**](https://github.com/shashi-deep/sre-lab) | 7 | SLOs, error budgets, overload, canaries and incidents | [![CI](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml) |
 | [**Monitoring**](https://github.com/shashi-deep/monitoring-lab) | 6 | Prometheus, Grafana, OpenTelemetry and logs | [![CI](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml) |
+| [**Kubernetes**](https://github.com/shashi-deep/kubernetes-lab) | 7 | Rollouts, admission, network policy, RBAC, operators and autoscaling | [![CI](https://github.com/shashi-deep/kubernetes-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/kubernetes-lab/actions/workflows/ci.yml) |
 | [**DevOps and platform**](https://github.com/shashi-deep/platform-engineering-lab) | 6 | Terraform, CI, containers, supply chain and GitOps | [![CI](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml) |
 
 Open a topic to see its projects.
@@ -187,6 +188,21 @@ Open a topic to see its projects.
 | [Tail sampling](https://github.com/shashi-deep/monitoring-lab/tree/main/04-otel-tail-sampling) | Keeps 300 of 300 error and slow traces; head sampling keeps 35 |
 | [Dashboards as code](https://github.com/shashi-deep/monitoring-lab/tree/main/05-dashboards-as-code) | Tests every panel query, then loads the dashboard into Grafana |
 | [Log pattern miner](https://github.com/shashi-deep/monitoring-lab/tree/main/06-log-pattern-miner) | Finds what is new in the logs since a deploy |
+
+</details>
+
+<details>
+<summary><b>Kubernetes</b></summary>
+
+| Project | What it shows |
+| --- | --- |
+| [Zero-downtime rollout](https://github.com/shashi-deep/kubernetes-lab/tree/main/01-zero-downtime-rollout) | 528 of 843 requests failed during an update; 0 of 3,231 with the full fix |
+| [Admission policies](https://github.com/shashi-deep/kubernetes-lab/tree/main/02-admission-policies) | Refuses 7 of 7 bad manifests with a clear message and accepts 6 of 6 good ones |
+| [Network policy tests](https://github.com/shashi-deep/kubernetes-lab/tree/main/03-network-policy-tests) | Tests 30 connections; one extra dash in the YAML reopens 3 of them |
+| [RBAC auditor](https://github.com/shashi-deep/kubernetes-lab/tree/main/04-rbac-auditor) | Finds indirect paths to cluster-admin; agrees with the API server on 320 of 320 questions |
+| [Tiny operator](https://github.com/shashi-deep/kubernetes-lab/tree/main/05-tiny-operator) | Recovers from a crash after each of its 6 writes |
+| [Autoscaler behaviour](https://github.com/shashi-deep/kubernetes-lab/tree/main/06-hpa-behaviour-lab) | A simulator that matches the real autoscaler on 180 of 180 decisions |
+| [Manifest linter](https://github.com/shashi-deep/kubernetes-lab/tree/main/07-manifest-linter) | Finds valid manifests that cause an outage later |
 
 </details>
 
