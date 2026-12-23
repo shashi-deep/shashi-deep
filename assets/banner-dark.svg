@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img"
+ aria-label="Shashi Deep. SRE, DevOps and AI infrastructure.">
+<rect x="1" y="1" width="1198" height="258" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="56" y="128" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#f0f6fc">Shashi Deep</text>
+<text x="58" y="174" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#9da7b3">SRE, DevOps and AI infrastructure</text>
+<path d="M700 70H1150" stroke="#1c2230"/><path d="M700 100H1150" stroke="#1c2230"/><path d="M700 130H1150" stroke="#1c2230"/><path d="M700 160H1150" stroke="#1c2230"/><path d="M700 190H1150" stroke="#1c2230"/><path d="M700 220H1150" stroke="#1c2230"/>
+<path d="M700 176 C740 170 760 150 800 154 S860 186 900 178 S960 128 1000 134 S1060 166 1090 156 S1130 140 1150 142" fill="none" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/>
+</svg>

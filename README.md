@@ -1,81 +1,187 @@
-## Hi There 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Shashi Deep. SRE, DevOps and AI infrastructure.">
+</picture>
 
-<a href="https://www.linkedin.com/in/shashideep/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin%20-%230077B5.svg?&style=flat&logo=linkedin&logoColor=white"/></a> &nbsp;
-<a href="mailto:dshashideep@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" /></a> &nbsp;
+41 small projects on running AI systems and the infrastructure under them. Each one takes a single problem, reproduces it, and tests a fix. Every README has the real output and a section on limits. Test data is synthetic or public.
 
+[LinkedIn](https://www.linkedin.com/in/shashideep/) &nbsp;·&nbsp; [Email](mailto:dshashideep@gmail.com)
 
-- 🔭 I’m currently working on Python.
-- 🌱 I’m currently learning K8s.
-- 🤝 I’m looking to collaborate on MLOps/SecOps.
-- 💬 Ask me about Cloud.
+## Selected work
 
-## Repo-links:
+<table>
+<tr>
+<td width="50%" valign="top">
 
+**[MCP rug-pull guard](https://github.com/shashi-deep/mcp-rugpull-guard)**
 
-### K8s :
-https://github.com/shashi-deep/kubernetes
+An MCP server can change its tools after you approve them. This proxy shows the client only the approved copy.
 
-### Elastic Search :
-https://github.com/shashi-deep/elastic-search
+`0 of 12 changes got through, against 7 of 12 for a common hash check`
 
-## 🛠 &nbsp;Tech Stack
+</td>
+<td width="50%" valign="top">
 
+**[Prompt injection lab](https://github.com/shashi-deep/agent-security-lab/tree/main/01-prompt-injection-lab)**
 
+Text in a document gives an AI agent orders. Six common defences, measured on a local model.
 
-#### Programming Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-#### Frameworks and Libraries
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy%20-%23013243.svg?&style=for-the-badge&logo=numpy&logoColor=white)&nbsp;
-![Pandas](https://img.shields.io/badge/pandas%20-%23150458.svg?&style=for-the-badge&logo=pandas&logoColor=white)&nbsp;
-![Asyncio](https://img.shields.io/badge/asyncio%20-%23150458.svg?&style=for-the-badge&logo=asyncio&logoColor=white)&nbsp;
-#### Container Orchestration Tools
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![docker-swarm](https://img.shields.io/badge/docker-swarm-%23326ce5.svg?style=for-the-badge&logo=docker-swarm&logoColor=white)
-![docker-compose](https://img.shields.io/badge/docker-compose-%23326ce5.svg?style=for-the-badge&logo=docker-compose&logoColor=white)
-#### Container Runtimes
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Docker](https://img.shields.io/badge/containerd-%230db7ed.svg?style=for-the-badge&logo=containerd&logoColor=black)
-#### Version Control
-![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-#### Cloud Providers
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-#### Servers
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-#### Database
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)
-![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Realm](https://img.shields.io/badge/Realm-39477F?style=for-the-badge&logo=realm&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-#### CI/CD
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-![CircleCI](https://img.shields.io/badge/CIRCLECI-%23161616.svg?style=for-the-badge&logo=circleci&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLabCI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/githubactions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-#### IAC/SCM
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
+`Unrequested mail: 18 of 30 runs undefended, 12 with prompt marks, 0 with checks in code`
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+**[Retry storm](https://github.com/shashi-deep/sre-lab/tree/main/04-retry-storm)**
 
+A database freezes for two seconds and the service stays down, because every layer is still retrying.
 
+`1 request became 64. A 10% retry budget recovered in about a second`
 
+</td>
+<td width="50%" valign="top">
 
+**[KV cache calculator](https://github.com/shashi-deep/llm-serving-lab/tree/main/06-kv-cache-calculator)**
 
+Works out how much GPU memory each LLM request needs from the model's config.
 
+`Matches 28 of 28 vLLM startup logs from public issues`
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+**[Runaway agent guard](https://github.com/shashi-deep/agent-reliability-lab/tree/main/01-runaway-agent-guard)**
 
+A stuck agent keeps calling the model until it reaches a very high default limit.
 
+`6 model calls instead of 5,003`
 
+</td>
+<td width="50%" valign="top">
+
+**[GitOps drift detector](https://github.com/shashi-deep/platform-engineering-lab/tree/main/06-gitops-drift-detector)**
+
+Manual changes hide among the fields that a Kubernetes server adds.
+
+`Found a hand-added variable that kubectl diff did not show`
+
+</td>
+</tr>
+</table>
+
+## All projects
+
+| Topic | Projects | Covers | Tests |
+| --- | --- | --- | --- |
+| [**AI agent security**](https://github.com/shashi-deep/agent-security-lab) | 7 | Prompt injection, tool poisoning, egress, policy and audit logs | [![CI](https://github.com/shashi-deep/agent-security-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shashi-deep/agent-security-lab/actions/workflows/ci.yml) |
+| [**AI agents**](https://github.com/shashi-deep/agent-reliability-lab) | 7 | Loops, replay tests, checkpoints, handoffs and MCP servers | [![CI](https://github.com/shashi-deep/agent-reliability-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shashi-deep/agent-reliability-lab/actions/workflows/ci.yml) |
+| [**LLM serving**](https://github.com/shashi-deep/llm-serving-lab) | 6 | Load, batching, caching, routing and memory for vLLM-style servers | [![CI](https://github.com/shashi-deep/llm-serving-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shashi-deep/llm-serving-lab/actions/workflows/ci.yml) |
+| [**SRE**](https://github.com/shashi-deep/sre-lab) | 7 | SLOs, error budgets, overload, canaries and incidents | [![CI](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shashi-deep/sre-lab/actions/workflows/ci.yml) |
+| [**Monitoring**](https://github.com/shashi-deep/monitoring-lab) | 6 | Prometheus, Grafana, OpenTelemetry and logs | [![CI](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shashi-deep/monitoring-lab/actions/workflows/ci.yml) |
+| [**DevOps and platform**](https://github.com/shashi-deep/platform-engineering-lab) | 6 | Terraform, CI, containers, supply chain and GitOps | [![CI](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shashi-deep/platform-engineering-lab/actions/workflows/ci.yml) |
+
+Open a topic to see its projects.
+
+<details>
+<summary><b>AI agent security</b></summary>
+
+| Project | What it shows |
+| --- | --- |
+| [Prompt injection lab](https://github.com/shashi-deep/agent-security-lab/tree/main/01-prompt-injection-lab) | Six defences measured on a local model: checks in code held, notes in the prompt did not |
+| [Tool poisoning scanner](https://github.com/shashi-deep/agent-security-lab/tree/main/02-tool-poisoning-scanner) | Finds 28 of 34 bad MCP tools in one set and only 7 of 24 in a harder one |
+| [Agent egress proxy](https://github.com/shashi-deep/agent-security-lab/tree/main/03-agent-egress-proxy) | Lets an agent's tools reach only approved hosts, and handles redirects and DNS tricks |
+| [Tool policy engine](https://github.com/shashi-deep/agent-security-lab/tree/main/04-tool-policy-engine) | Rules decide which tool calls may run; 0 of 23 bypass attempts got through |
+| [Trace secret scanner](https://github.com/shashi-deep/agent-security-lab/tree/main/05-trace-secret-scanner) | Removes keys and personal data from LLM traces, and measures what it misses |
+| [Memory poisoning demo](https://github.com/shashi-deep/agent-security-lab/tree/main/06-memory-poisoning-demo) | A planted fact misleads 7 of 10 later sessions, and 0 of 10 with trust checks in code |
+| [Tamper-evident audit log](https://github.com/shashi-deep/agent-security-lab/tree/main/07-tamper-evident-audit-log) | Shows where an agent's log was edited, cut or reordered |
+
+</details>
+
+<details>
+<summary><b>AI agents</b></summary>
+
+| Project | What it shows |
+| --- | --- |
+| [Runaway agent guard](https://github.com/shashi-deep/agent-reliability-lab/tree/main/01-runaway-agent-guard) | A stuck LangGraph agent stops after 6 model calls instead of 5,003 |
+| [Record and replay testing](https://github.com/shashi-deep/agent-reliability-lab/tree/main/02-record-replay-testing) | Notices 6 of 6 agent edits; tests with canned replies notice 1 |
+| [Checkpoint growth](https://github.com/shashi-deep/agent-reliability-lab/tree/main/03-checkpoint-growth) | 0.09 MB of chat became a 30.83 MB database, and 0.17 MB after pruning |
+| [Context compaction](https://github.com/shashi-deep/agent-reliability-lab/tree/main/04-context-compaction) | Simulated: rewriting the summary keeps 66% of facts; pinning facts and appending keeps 94% |
+| [Multi-agent handoff](https://github.com/shashi-deep/agent-reliability-lab/tree/main/05-multi-agent-handoff) | A message delivered twice causes 1 refund, not 2 |
+| [MCP session routing](https://github.com/shashi-deep/agent-reliability-lab/tree/main/06-mcp-session-routing) | Why MCP sessions break behind two server processes, and three ways to route them |
+| [MCP server testkit](https://github.com/shashi-deep/agent-reliability-lab/tree/main/07-mcp-server-testkit) | Six checks for local MCP servers; finds all 13 planted faults |
+
+</details>
+
+<details>
+<summary><b>LLM serving</b></summary>
+
+| Project | What it shows |
+| --- | --- |
+| [LLM load tester](https://github.com/shashi-deep/llm-serving-lab/tree/main/01-llm-load-tester) | Shows the queue a closed-loop test hides: p95 first token 117 ms or 3,074 ms |
+| [Continuous batching simulator](https://github.com/shashi-deep/llm-serving-lab/tree/main/02-continuous-batching-simulator) | Simulated: a token budget cuts p99 pauses between tokens from 219 to 33 ms |
+| [Prompt cache linter](https://github.com/shashi-deep/llm-serving-lab/tree/main/03-prompt-cache-linter) | Finds the character that stops prompt reuse |
+| [Semantic cache risks](https://github.com/shashi-deep/llm-serving-lab/tree/main/04-semantic-cache-risks) | On a deliberately hard set, 76 of 142 cache hits were wrong answers |
+| [Model gateway](https://github.com/shashi-deep/llm-serving-lab/tree/main/05-model-gateway) | A full outage costs 6 backend calls per 100 requests, not 300 |
+| [KV cache calculator](https://github.com/shashi-deep/llm-serving-lab/tree/main/06-kv-cache-calculator) | Matches 28 of 28 vLLM startup logs from public issues |
+
+</details>
+
+<details>
+<summary><b>SRE</b></summary>
+
+| Project | What it shows |
+| --- | --- |
+| [SLO burn-rate alerts](https://github.com/shashi-deep/sre-lab/tree/main/01-slo-burn-rate-alerts) | Simulated: 0.1 false pages a month instead of 14.2 |
+| [Error budget gate](https://github.com/shashi-deep/sre-lab/tree/main/02-error-budget-gate) | Ship, slow down or freeze, with an override two people sign |
+| [Chaos proxy](https://github.com/shashi-deep/sre-lab/tree/main/03-chaos-proxy) | Seven HTTP clients through nine bad network conditions |
+| [Retry storm](https://github.com/shashi-deep/sre-lab/tree/main/04-retry-storm) | One request becomes 64. A 10% retry budget recovers in about a second |
+| [Load shedding](https://github.com/shashi-deep/sre-lab/tree/main/05-load-shedding) | At twice capacity: about 200 useful answers a second instead of 0 |
+| [Canary analysis](https://github.com/shashi-deep/sre-lab/tree/main/06-canary-analysis) | Simulated: 0.8% false alarms instead of 39% |
+| [Incident timeline](https://github.com/shashi-deep/sre-lab/tree/main/07-incident-timeline) | Repairs wrong clocks, then drafts a blameless postmortem |
+
+</details>
+
+<details>
+<summary><b>Monitoring</b></summary>
+
+| Project | What it shows |
+| --- | --- |
+| [Alert rule tests](https://github.com/shashi-deep/monitoring-lab/tree/main/01-alert-rule-tests) | Five alert rules that pass the linter and can never fire |
+| [Cardinality finder](https://github.com/shashi-deep/monitoring-lab/tree/main/02-cardinality-finder) | Finds the label that turned 147 series into 8,003 |
+| [TLS expiry exporter](https://github.com/shashi-deep/monitoring-lab/tree/main/03-tls-expiry-exporter) | Still reports the date after the certificate has expired |
+| [Tail sampling](https://github.com/shashi-deep/monitoring-lab/tree/main/04-otel-tail-sampling) | Keeps 300 of 300 error and slow traces; head sampling keeps 35 |
+| [Dashboards as code](https://github.com/shashi-deep/monitoring-lab/tree/main/05-dashboards-as-code) | Tests every panel query, then loads the dashboard into Grafana |
+| [Log pattern miner](https://github.com/shashi-deep/monitoring-lab/tree/main/06-log-pattern-miner) | Finds what is new in the logs since a deploy |
+
+</details>
+
+<details>
+<summary><b>DevOps and platform</b></summary>
+
+| Project | What it shows |
+| --- | --- |
+| [Terraform module tests](https://github.com/shashi-deep/platform-engineering-lab/tree/main/01-terraform-module-tests) | Catches 17 of 17 weakened copies of a module, without a cloud account |
+| [Terraform plan gate](https://github.com/shashi-deep/platform-engineering-lab/tree/main/02-terraform-plan-gate) | Blocks risky changes that the plan summary hides |
+| [Workflow security linter](https://github.com/shashi-deep/platform-engineering-lab/tree/main/03-actions-security-linter) | Compared with zizmor on 181 public workflows, including what it misses |
+| [Container image diet](https://github.com/shashi-deep/platform-engineering-lab/tree/main/04-container-image-diet) | From 1,122.7 MB and 483 packages to 60.2 MB and 39 |
+| [Supply chain evidence](https://github.com/shashi-deep/platform-engineering-lab/tree/main/05-supply-chain-evidence) | Signed SBOM, checked in a second job; 6 of 6 tampered copies rejected |
+| [GitOps drift detector](https://github.com/shashi-deep/platform-engineering-lab/tree/main/06-gitops-drift-detector) | Reports a manual change that kubectl diff does not show |
+
+</details>
+
+<details>
+<summary><b>Standalone</b></summary>
+
+| Project | What it shows |
+| --- | --- |
+| [MCP rug-pull guard](https://github.com/shashi-deep/mcp-rugpull-guard) | Blocks an MCP server that changes its tools after you approved them |
+| [One approval, two tickets](https://github.com/shashi-deep/langgraph-interrupt-double-execution) | Why LangGraph interrupt() can repeat side effects, and what stops it |
+
+</details>
+
+## Tools used here
+
+Python, LangGraph, MCP, Prometheus, Grafana, OpenTelemetry, Kubernetes, Terraform, Docker, GitHub Actions, cosign
